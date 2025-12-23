@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر اي بن انك</title>
+  <link rel="stylesheet" href="style.css">
+
+
+    
+   
+</head>
+
+<body>
+
+  <div class="slider">
+    <div class="slides">
+      <img src="https://i.suar.me/81ZwM/m" alt="بنر 1">
+      <img src="https://i.suar.me/rprVy/m" alt="بنر 2"
+>
+    </div>
+
+    <button class="btn prev">&#10094;</button>
+    <button class="btn next">&#10095;</button>
+  </div>
+  
+ <div class="ull">
+   <img src="https://i.suar.me/dpG3E/m" 
+   alt="imge1" width="100"/>
+   
+ </div>
+ 
+<div class="uii">
+ <img src="https://i.suar.me/qn8ag/m"
+ alt="imge2" width="10"/>
+
+</div>
+<div class="l">
+  <h6>٢٢٥</h6>
+</div>
+<div id="n">
+ <h6>الكمية:1</h6>
+</div>
+
+
+  <button class="button">شراء المنتج</button width"500">
+</a>
+
+</body>
+</html>
+
+
+
+  <script>
+    const slides = document.querySelector('.slides');
+    const images = document.querySelectorAll('.slides img');
+    const nextBtn = document.querySelector('.next');
+    const prevBtn = document.querySelector('.prev');
+
+    let index = 0;
+
+    function updateSlider() {
+      slides.style.transform = `translateX(${index * 100}%)`;
+    }
+
+    nextBtn.addEventListener('click', () => {
+      index++;
+      if (index >= images.length) index = 0;
+      updateSlider();
+    });
+
+    prevBtn.addEventListener('click', () => {
+      index--;
+      if (index < 0) index = images.length - 1;
+      updateSlider();
+    });
+  </script>
